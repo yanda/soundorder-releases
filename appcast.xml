@@ -4,6 +4,15 @@
     <channel>
         <title>SoundOrder</title>
         <item>
+            <title>1.1.1</title>
+            <description><![CDATA[<p>Improves automatic input and output switching after undocking, including on macOS 27.2 betas.</p><p>SoundOrder now watches device availability, rechecks while devices settle, and recovers from missed notifications or temporary audio errors. It verifies the actual route after requesting a switch. Paused enforcement and Zoom-managed routes remain respected.</p>]]></description>
+            <pubDate>Wed, 07 Oct 2026 10:29:10 -0700</pubDate>
+            <sparkle:version>1.1.1</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/yanda/soundorder-releases/releases/download/v1.1.1/SoundOrder-1.1.1.dmg" length="3581295" type="application/octet-stream" sparkle:edSignature="RPrQAHhWAjJXOS+Pptxzso50/IJYM1PmH77dUkoygOky8kEQSwFYHi9n6RGwkFgMzcqvgL2xXDbmEqyPSDQUAQ=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Tue, 21 Jul 2026 17:15:59 -0400</pubDate>
             <sparkle:version>1.1.0</sparkle:version>
@@ -18,14 +27,6 @@
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/yanda/soundorder-releases/releases/download/v1.0.1/SoundOrder-1.0.1.dmg" length="3915449" type="application/octet-stream" sparkle:edSignature="kh7YIN0hjrffxOqv1q2DeG3fvsvFvJMGHABEZyu5Ra4ur0TreQmV0Fsh2hWMyHbsAIblG8vgbB1VfdHbvZzDCg=="/>
-        </item>
-        <item>
-            <title>1.0.0</title>
-            <pubDate>Mon, 06 Jul 2026 11:00:33 -0700</pubDate>
-            <sparkle:version>1.0.0</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yanda/soundorder-releases/releases/download/v1.0.0/SoundOrder-1.0.0.dmg" length="3911058" type="application/octet-stream" sparkle:edSignature="tfB9viIk4QMOEcPZrlz/ODz0qfuuv96lj1VZRBxY3FiF5l2RsOl6+u0obbpbHWCnchB5U4AtW6oyK4U5JfZuDg=="/>
         </item>
     </channel>
 </rss>
